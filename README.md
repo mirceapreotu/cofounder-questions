@@ -32,20 +32,20 @@ The skill prefers "Unknown" to a guess. It does not invent events, finances, leg
 
 ## Install
 
-To try it in Claude Code from a local checkout:
+In Claude Code:
+
+```
+/plugin marketplace add mirceapreotu/cofounder-questions
+/plugin install cofounder-questions@cofounder-questions
+```
+
+Then run `/reload-plugins` or start a new session.
+
+To try a local checkout without installing:
 
 ```bash
 claude --plugin-dir /path/to/cofounder-questions
 ```
-
-For a permanent install, the repo is its own marketplace. In Claude Code:
-
-```
-/plugin marketplace add /path/to/cofounder-questions
-/plugin install cofounder-questions@cofounder-questions
-```
-
-Use a Git URL in place of the path once the repo is hosted.
 
 ## Use
 
