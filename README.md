@@ -78,7 +78,6 @@ Your assessment reports and LinkedIn data are personal data. The PDF does not in
 ```
 .claude-plugin/plugin.json                          plugin manifest
 .claude-plugin/marketplace.json                     marketplace entry for /plugin install
-.claude-plugin/icon.png                             plugin icon
 skills/cofounder-questions/SKILL.md                 the skill
 skills/cofounder-questions/references/pdf-format.md   PDF layout, loaded when building the report
 ```
