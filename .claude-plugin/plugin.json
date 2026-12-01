@@ -1,0 +1,19 @@
+{
+  "name": "cofounder-questions",
+  "version": "1.0.0",
+  "description": "Draft impartial, citation-backed answers to a co-founder question list from your Wingfinder or Gallup reports and LinkedIn profile, as a PDF report.",
+  "author": {
+    "name": "Mircea Preotu"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cofounder",
+    "co-founder",
+    "startup",
+    "wingfinder",
+    "gallup",
+    "cliftonstrengths",
+    "linkedin",
+    "assessment"
+  ]
+}

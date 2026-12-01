@@ -1,0 +1,17 @@
+{
+  "name": "cofounder-questions",
+  "owner": {
+    "name": "Mircea Preotu"
+  },
+  "metadata": {
+    "description": "Co-founder question assessor: source-cited answers from assessment reports and LinkedIn."
+  },
+  "plugins": [
+    {
+      "name": "cofounder-questions",
+      "source": "./",
+      "description": "Draft impartial, citation-backed answers to a co-founder question list from your Wingfinder or Gallup reports and LinkedIn profile, as a PDF report.",
+      "version": "1.0.0"
+    }
+  ]
+}
