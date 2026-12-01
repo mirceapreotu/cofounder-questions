@@ -73,6 +73,8 @@ After that it writes the report without more questions and ends with the PDF's p
 
 Your assessment reports and LinkedIn data are personal data. The PDF does not include the original reports or raw LinkedIn data, only the drafted answers, short citation quotes and a list of sources. It still describes you in detail, so think about who you share it with.
 
+Full policy: [Privacy](PRIVACY.md).
+
 ## Files
 
 ```
